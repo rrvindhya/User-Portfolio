@@ -17,18 +17,19 @@ const services = [
 ];
 
 const projects = [
-    { title: "DeManual AI Calendar", link: "#", icon: '🗓️', gradient: 'from-blue-500 to-purple-500', description: "AI-powered smart productivity calendar." },
-    { title: "CMWS", link: "#", icon: '🏢', gradient: 'from-indigo-500 to-teal-400', description: "Modern business management web solution." },
-    { title: "NoteBack", link: "#", icon: '📝', gradient: 'from-orange-500 to-pink-500', description: "Cloud-based note-taking and backup tool." },
-    { title: "Learnify", link: "#", icon: '📚', gradient: 'from-cyan-400 to-purple-500', description: "AI learning assistant for students." },
-    { title: "AI Code Reviewer", link: "#", icon: '🤖', gradient: 'from-violet-600 to-blue-400', description: "AI-driven code review web app." },
-    { title: "CyberGuard", link: "#", icon: '🛡️', gradient: 'from-blue-600 to-green-400', description: "Cybersecurity awareness & defense portal." },
-    { title: "Bondify", link: "#", icon: '💬', gradient: 'from-purple-500 to-pink-500', description: "Smart social connection and networking app." },
-    { title: "MatchPulse", link: "#", icon: '❤️', gradient: 'from-red-500 to-violet-500', description: "Intelligent matchmaking web platform." },
-    { title: "NameSpark", link: "#", icon: '💡', gradient: 'from-yellow-400 to-blue-500', description: "AI name generator for startups and brands." },
-    { title: "3D Solar System", link: "#", icon: '🌌', gradient: 'from-gray-800 via-gray-900 to-black', description: "Interactive 3D solar system visualization." },
-    { title: "VinYouTube", link: "#", icon: '▶️', gradient: 'from-red-600 to-black', description: "Minimal YouTube clone with smart filters." },
+    { title: "Project 1", link: "#", gradient: 'from-blue-500 to-purple-500', description: "AI-powered smart productivity calendar." },
+    { title: "Project 1", link: "#", gradient: 'from-indigo-500 to-teal-400', description: "Modern business management web solution." },
+    { title: "Project 1", link: "#", gradient: 'from-orange-500 to-pink-500', description: "Cloud-based note-taking and backup tool." },
+    { title: "Project 1", link: "#", gradient: 'from-cyan-400 to-purple-500', description: "AI learning assistant for students." },
+    { title: "Project 1", link: "#", gradient: 'from-violet-600 to-blue-400', description: "AI-driven code review web app." },
+    { title: "Project 1", link: "#", gradient: 'from-blue-600 to-green-400', description: "Cybersecurity awareness & defense portal." },
+    { title: "Project 1", link: "#", gradient: 'from-purple-500 to-pink-500', description: "Smart social connection and networking app." },
+    { title: "Project 1", link: "#", gradient: 'from-red-500 to-violet-500', description: "Intelligent matchmaking web platform." },
+    { title: "Project 1", link: "#", gradient: 'from-yellow-400 to-blue-500', description: "AI name generator for startups and brands." },
+    { title: "Project 1", link: "#", gradient: 'from-gray-800 via-gray-900 to-black', description: "Interactive 3D solar system visualization." },
+    { title: "Project 1", link: "#", gradient: 'from-red-600 to-black', description: "Minimal YouTube clone with smart filters." },
 ];
+
 
 
 // --- NAVBAR --- //
