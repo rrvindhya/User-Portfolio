@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Portfolio | Web Developer & AI Specialist</title>
+    <meta name="description" content="Stunning personal portfolio for a freelance web developer & AI automation specialist. Offering modern websites, AI solutions, and automation services.">
+    <meta name="keywords" content="Freelance Web Developer, AI Website Services, Automation Solutions, User, Portfolio, React, AI Specialist">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      @keyframes gradientBG {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+      body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(-45deg, #0f172a, #1e1b4b, #051e26, #233254);
+        background-size: 400% 400%;
+        animation: gradientBG 20s ease infinite;
+        color: #e5e7eb;
+      }
+      .glow-border {
+        position: relative;
+        overflow: hidden;
+      }
+      .glow-border::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        border-radius: inherit;
+        padding: 1px; /* border thickness */
+        background: linear-gradient(45deg, rgba(255,255,255,0.3), rgba(255,255,255,0.1));
+        -webkit-mask: 
+            linear-gradient(#fff 0 0) content-box, 
+            linear-gradient(#fff 0 0);
+        -webkit-mask-composite: destination-out;
+        mask-composite: exclude;
+      }
+      @keyframes fadeInDown {
+        from { opacity: 0; transform: translateY(-20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-fade-in-down {
+          animation: fadeInDown 0.8s ease-out forwards;
+      }
+      .animate-fade-in-up {
+          animation: fadeInUp 0.8s ease-out 0.2s forwards;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
